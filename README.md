@@ -100,9 +100,6 @@ Respuesta (201 Created):
 }
 ```
 
-## Capturas
-*(Aquí se agregan las capturas de las pruebas en Postman: GET, POST, PUT y DELETE.)*
-
 ## Problemas comunes
 | Mensaje | Qué significa |
 |---|---|
